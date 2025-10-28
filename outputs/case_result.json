@@ -1,0 +1,27 @@
+{
+  "record": {
+    "I_novedad": 4,
+    "I_prop_tecnologica": 3,
+    "S_ambiental": 5,
+    "S_social": 4,
+    "E_exp_sector": "media",
+    "C_acceso_mercado": 3,
+    "F_inversion_inicial": 5000000.0
+  },
+  "dim_scores": {
+    "innovacion": 0.625,
+    "sostenibilidad": 0.875,
+    "equipo": 0.5,
+    "escalabilidad": 0.5,
+    "finanzas": 0.5
+  },
+  "dim_explain": {
+    "innovacion": "intermedia",
+    "sostenibilidad": "fortaleza",
+    "equipo": "intermedia",
+    "escalabilidad": "intermedia",
+    "finanzas": "intermedia"
+  },
+  "score": 0.63125,
+  "label": "POTENCIAL MEDIO"
+}

@@ -1,0 +1,6 @@
+typer==0.12.3
+pyyaml==6.0.2
+scikit-learn>=1.4.2
+joblib==1.4.0
+pytest==8.2.0
+click==8.1.7

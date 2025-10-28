@@ -1,0 +1,73 @@
+unit: idea_negocio
+dimensions:
+  innovacion:
+    variables:
+    - name: I_novedad
+      type: ordinal
+      scale:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      missing: allow
+    - name: I_prop_tecnologica
+      type: ordinal
+      scale:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      missing: allow
+  sostenibilidad:
+    variables:
+    - name: S_ambiental
+      type: ordinal
+      scale:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      missing: allow
+    - name: S_social
+      type: ordinal
+      scale:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      missing: allow
+  equipo:
+    variables:
+    - name: E_exp_sector
+      type: categorical
+      domain:
+      - baja
+      - media
+      - alta
+      missing: allow
+  escalabilidad:
+    variables:
+    - name: C_acceso_mercado
+      type: ordinal
+      scale:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      missing: allow
+  finanzas:
+    variables:
+    - name: F_inversion_inicial
+      type: continuous_pos
+      min: 0
+      missing: allow
+policies:
+  missing:
+    ordinal: mode
+    categorical: mode
+    continuous_pos: median

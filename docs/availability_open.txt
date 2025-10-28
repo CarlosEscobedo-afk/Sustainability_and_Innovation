@@ -1,0 +1,1 @@
+**Disponibilidad de código.** El código fuente que implementa el pipeline propuesto y el modo de caso de estudio (sin datos) se encuentra disponible en un repositorio público (URL/DOI), e incluye instrucciones para: (i) ejecutar el caso de estudio end-to-end y (ii) entrenar el pipeline cuando exista un dataset. No se publican datos por no disponer de ellos.

@@ -1,0 +1,1 @@
+**Disponibilidad de código (revisión anónima).** Para preservar el anonimato, el repositorio con el código que implementa el pipeline y el modo de caso de estudio (sin datos) se ha puesto a disposición del editor/enlace anónimo. Tras la aceptación, el repositorio será archivado con DOI y se enlazará públicamente. No se incluyen datos.
